@@ -1,0 +1,16 @@
+{
+  "movies": [
+    {
+      "id": "ba30",
+      "title": "hello",
+      "year": 2020,
+      "genre": "horroe"
+    },
+    {
+      "id": "857b",
+      "title": "Maze runner",
+      "genre": "SCI-FI",
+      "year": 2014
+    }
+  ]
+}
